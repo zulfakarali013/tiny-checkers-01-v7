@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/zulfakarali013/tiny-checkers-01-v7/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/zulfakarali013/tiny-checkers-01-v7/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers engine in 3,538 bytes of Python. Bitboard board representation
+A checkers engine in 3,778 bytes of Python. Bitboard board representation
 with packed integer moves; negamax alpha-beta search with PVS, LMR, killer
 and history move ordering and a transposition table; capture extension so a
 leaf is never a position with a capture pending. Evaluation is a handcrafted
