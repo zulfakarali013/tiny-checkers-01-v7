@@ -18,6 +18,18 @@ carries the engine as an lzma-compressed, base85-encoded payload that it
 unpacks and execs; the readable source was measured at Elo 1261 mean over
 3 local practice instances (kit grade-local, process driver).
 
+## Design notes
+
+Node budget per move, by pieces left on the board: 14,000 (opening,
+more than 16 pieces), 24,000 (middlegame), 38,000 (late game), 55,000
+(endgame, 5 or fewer pieces), drawn from a 1.1M-node bank per game with a
+4,000-node floor, so long games never starve the search. LMR is switched
+off at 6 or fewer pieces, where tactics are too sharp to reduce. Against
+the 40-ply no-capture draw, leaf values decay toward a draw from 20 quiet
+plies on, and a position at the limit keeps only a quarter of its value
+for the side ahead — the engine spends its advantage before the clock
+takes it.
+
 ## Run it
 
 ```sh
